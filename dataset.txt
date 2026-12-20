@@ -1,0 +1,19 @@
+Artificial intelligence is a branch of computer science that develops intelligent machines.
+
+Machine learning allows computers to learn from data and improve their performance.
+
+Natural language processing helps computers understand and generate human language.
+
+GPT-2 is a transformer-based language model used for text generation.
+
+Text generation is an important application of artificial intelligence.
+
+Deep learning uses neural networks to learn complex patterns from data.
+
+Python is a popular programming language used in artificial intelligence.
+
+Artificial intelligence is transforming education, healthcare and robotics.
+
+Transformers use attention mechanisms to understand relationships between words.
+
+Fine-tuning adapts a pretrained model to a specific dataset.
